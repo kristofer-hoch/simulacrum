@@ -3,15 +3,30 @@ name: Test Environment Called
 on:
     workflow_call: 
         inputs:
-            run-environment:
-                description: 'Optional environment to run the'
+            UIPATH_AUTHORITY:
+                required: true
                 type: string
+            UIPATH_ORGANIZATION:
+                required: true
+                type: string
+            UIPATH_TENANT_NAME:
+                required: true
+                type: string
+        secrets:
+            UIPATH_CLIENT_ID:
+                description: 'UiPath Client ID for Orchestrator authentication'
+                required: true
+            UIPATH_SECRET:
+                description: 'UiPath Secret for Orchestrator authentication'
+                required: true
+
 jobs:
     job1:
         runs-on: ubuntu-latest
-        environment: ${{ inputs.run-environment }}
         steps:
             - name: Display Environment
               run: |
-                echo "Run Environment: ${{ inputs.run-environment }}"
-                echo "Client ID: ${{ secrets.UIPATH_CLIENT_ID }}"
+                echo "Client ID: ${{ secrets.UIPATH_CLIENT_ID }}"                
+                echo "UIPATH_AUTHORITY: ${{ inputs.UIPATH_AUTHORITY }}"
+                echo "UIPATH_ORGANIZATION: ${{ inputs.UIPATH_ORGANIZATION }}"
+                echo "UIPATH_TENANT_NAME: ${{ inputs.UIPATH_TENANT_NAME }}"
