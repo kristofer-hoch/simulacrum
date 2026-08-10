@@ -1,0 +1,17 @@
+name: Test Environment Called
+
+on:
+    workflow_call: 
+        inputs:
+            run-environment:
+                description: 'Optional environment to run the'
+                type: environment
+jobs:
+    job1:
+        runs-on: ubuntu-latest
+        environment: ${{ inputs.run-environment }}
+        steps:
+            - name: Display Environment
+              run: |
+                echo "Run Environment: ${{ inputs.run-environment }}"
+                echo "Client ID: ${{ secrets.UIPATH_CLIENT_ID }}"

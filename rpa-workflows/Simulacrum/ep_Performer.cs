@@ -56,12 +56,14 @@ namespace Simulacrum
         }
         
         private void SetTranscationFailureStatus(Exception exception, UiPath.Core.Activities.ErrorType errorType, QueueItem transactionItem) {
+            var dict = new Dictionary<string, object>(); 
+
             system.SetTransactionStatus(
                 transactionItem, 
                 ProcessingStatus.Failed, 
                 string.Empty,
-                transactionItem.SpecificContent,
-                null,
+                dict,
+                dict,
                 exception.Message,
                 errorType,
                 "The process encountered an exception",
