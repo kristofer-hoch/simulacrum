@@ -1,13 +1,15 @@
+name: Test Environment Caller
 on:
   workflow_dispatch:  
     inputs:
         run-environment:
             description: 'Optional environment to run the'
+            required: true
+            default: 'Development'
             type: environment
-
 jobs:
     job1:
         uses: ./.github/workflows/test-environment-called.yml
         with:
-            environment: '${{ inputs.run-environment }}'
-            runs-on: 'ubuntu-latest'
+            run-environment: ${{ inputs.run-environment }}
+
