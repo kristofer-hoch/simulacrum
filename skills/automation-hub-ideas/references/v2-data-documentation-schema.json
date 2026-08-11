@@ -1,0 +1,123 @@
+{
+  "document_type": "automation_hub_data_information",
+  "schema_version": "2.0",
+  "generated_at": "string",
+  "automation": {
+    "automation_id": "string",
+    "automation_name": "string",
+    "process_id": "string",
+    "idea_url_slug": "string",
+    "category_path": {
+      "category_1": "string",
+      "category_2": "string",
+      "category_3": "string"
+    },
+    "execution_model": {
+      "classification": "single_job | transactional",
+      "confidence": "string",
+      "rationale": "string",
+      "queueing_recommendation": "string"
+    },
+    "description": "string"
+  },
+  "process_volumetry": {
+    "source": "Automation Hub Detail Assessment",
+    "fields": [
+      {
+        "field_name": "string",
+        "question_text": "string",
+        "value": "string | number | boolean | null",
+        "unit": "string",
+        "source_assessment": "string",
+        "source_section": "string",
+        "notes": "string"
+      }
+    ]
+  },
+  "applications": [
+    {
+      "application_name": "string",
+      "assignment_scope": "string",
+      "source": "string"
+    }
+  ],
+  "data_sources": [
+    {
+      "source_id": "string",
+      "source_type": "string",
+      "application": "string",
+      "data_object": "string",
+      "location": "string",
+      "mailbox": "string",
+      "owner_group": "string",
+      "usage": "string",
+      "confirmation_status": "string"
+    }
+  ],
+  "primary_entities": [
+    "string"
+  ],
+  "input_schema": {
+    "schema_name": "string",
+    "schema_version": "string",
+    "schema_type": "string",
+    "sources": [
+      "string"
+    ],
+    "records": [
+      {
+        "name": "string",
+        "description": "string",
+        "grain": "string"
+      }
+    ],
+    "fields": [
+      {
+        "name": "string",
+        "type": "string",
+        "required": true,
+        "description": "string",
+        "examples": []
+      }
+    ]
+  },
+  "output_schema": {
+    "schema_name": "string",
+    "schema_version": "string",
+    "schema_type": "string",
+    "destinations": [
+      "string"
+    ],
+    "records": [
+      {
+        "name": "string",
+        "description": "string",
+        "grain": "string"
+      }
+    ],
+    "fields": [
+      {
+        "name": "string",
+        "type": "string",
+        "required": true,
+        "description": "string",
+        "examples": []
+      }
+    ]
+  },
+  "business_process_specific_kpis": [
+    {
+      "name": "string",
+      "definition": "string",
+      "unit": "string",
+      "target_direction": "string"
+    }
+  ],
+  "validation": {
+    "has_input_schema": true,
+    "has_output_schema": true,
+    "kpi_count": 0,
+    "application_count": 0,
+    "data_source_count": 0
+  }
+}

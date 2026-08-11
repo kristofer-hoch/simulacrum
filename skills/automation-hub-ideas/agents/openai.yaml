@@ -1,0 +1,7 @@
+interface:
+  display_name: "Automation Hub Ideas"
+  short_description: "Plan, enrich, document, and API-create AH ideas"
+  default_prompt: "Use $automation-hub-ideas to plan, enrich, document, and create Automation Hub ideas through Automation Hub APIs with categories, applications, data sources, schemas, KPIs, Process Volumetry, and v2.0 attached data documentation."
+
+policy:
+  allow_implicit_invocation: true
