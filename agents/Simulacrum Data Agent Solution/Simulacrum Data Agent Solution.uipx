@@ -1,0 +1,13 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "651748a5-7c6a-48e2-3ace-08deddc3e058",
+  "Projects": [
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "Simulacrum Data Agent/project.uiproj",
+      "Id": "3a4fa868-6a5d-49dd-ac7b-6f9864375cc5"
+    }
+  ],
+  "AutomationHubIdeaUrl": null
+}

@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Simulacrum Data Agent",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "3a4fa868-6a5d-49dd-ac7b-6f9864375cc5",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Simulacrum Data Agent",
+      "description": null
+    },
+    "locks": [],
+    "key": "bcfa620a-b36b-46a6-a45a-b780acf88122"
+  }
+}
