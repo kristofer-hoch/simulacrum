@@ -22,3 +22,6 @@ runs:
         run: |
             uip tools install @uipath/orchestrator-tool --output json
             uip tools install @uipath/rpa-tool --output json
+            uip tools install @uipath/codedapp --output json
+            uip tools install @uipath/solution --output json
+
