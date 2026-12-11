@@ -7,6 +7,38 @@
       "type": "process"
     },
     {
+      "filePath": "ep_MaestroDispatcher.cs",
+      "uniqueId": "08e327ff-4cd9-4447-9d89-e6c65b8859c8",
+      "type": "process"
+    },
+    {
+      "filePath": "ep_MaestroPerformer.cs",
+      "uniqueId": "b98d6c7b-5c9d-4b2c-9c4d-2dd8a97c5e1f",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "in_InputData": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "in_InputData"
+        ]
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "out_OutputData": {
+            "type": "string"
+          },
+          "out_Status": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
       "filePath": "ep_Performer.cs",
       "uniqueId": "69f4808a-dff4-4e06-88fe-c1dc89350f35",
       "type": "process"
@@ -15,6 +47,150 @@
       "filePath": "ep_SingleJob.cs",
       "uniqueId": "452cb66e-bc4f-4de6-ba20-8b7b77920d77",
       "type": "process"
+    },
+    {
+      "filePath": "Workflows\\LogInsightsData.cs",
+      "uniqueId": "fd5365f5-00b0-4b3f-bee4-46051c415bcc",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "config": {
+            "type": "object",
+            "properties": {
+              "Applications": {
+                "$ref": "#/$defs/iListOfString"
+              },
+              "AutomationId": {
+                "type": "string"
+              },
+              "AutomationName": {
+                "type": "string"
+              },
+              "AutomationDescription": {
+                "type": "string"
+              },
+              "BusinessUnit": {
+                "type": "string"
+              },
+              "ConfigurationDocumentType": {
+                "type": "string"
+              },
+              "ConfigurationSchemaVersion": {
+                "type": "string"
+              },
+              "DataAgentOrchestratorFolder": {
+                "type": "string"
+              },
+              "DataAgentProcessName": {
+                "type": "string"
+              },
+              "DataInput": {
+                "type": "string"
+              },
+              "DataSources": {
+                "$ref": "#/$defs/iListOfString"
+              },
+              "DataOutput": {
+                "type": "string"
+              },
+              "DataKPI": {
+                "type": "string"
+              },
+              "InsightsDataMapping": {
+                "type": "object",
+                "properties": {
+                  "StringVariables": {
+                    "$ref": "#/$defs/dictionaryOfStringAndString"
+                  },
+                  "NumberVariables": {
+                    "$ref": "#/$defs/dictionaryOfStringAndString"
+                  },
+                  "DateTimeVariables": {
+                    "$ref": "#/$defs/dictionaryOfStringAndString"
+                  },
+                  "ZipCodeVariables": {
+                    "$ref": "#/$defs/dictionaryOfStringAndString"
+                  }
+                }
+              },
+              "IsTransactional": {
+                "type": "boolean"
+              },
+              "QueueName": {
+                "type": "string"
+              },
+              "RawJsonString": {
+                "type": "string"
+              },
+              "StandardLogFields": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object"
+                }
+              }
+            },
+            "$defs": {
+              "iListOfString": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "dictionaryOfStringAndString": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "data": {
+            "type": "object",
+            "properties": {
+              "LoggableDataGroupIdValue": {
+                "type": "string"
+              },
+              "LoggableDataGroupIdName": {
+                "type": "string"
+              },
+              "CustomStringVariables": {
+                "$ref": "#/$defs/dictionaryOfStringAndString"
+              },
+              "CustomNumberVariables": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "number",
+                  "minimum": -1.7976931348623157E+308,
+                  "maximum": 1.7976931348623157E+308
+                }
+              },
+              "CustomDateTimeVariables": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "format": "date-time"
+                }
+              },
+              "CustomZipCodeVariables": {
+                "$ref": "#/$defs/dictionaryOfStringAndString"
+              }
+            },
+            "$defs": {
+              "dictionaryOfStringAndString": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "required": [
+          "config",
+          "data"
+        ]
+      }
     }
   ]
 }
