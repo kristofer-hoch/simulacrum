@@ -10,14 +10,14 @@
   "entitiesStores": [],
   "schemaVersion": "4.0",
   "studioVersion": "26.0.189.0",
-  "projectVersion": "1.0.0",
+  "projectVersion": "2026.11.11.7",
   "runtimeOptions": {
     "autoDispose": false,
     "netFrameworkLazyLoading": false,
     "isPausable": true,
     "isAttended": false,
     "requiresUserInteraction": false,
-    "supportsPersistence": false,
+    "supportsPersistence": true,
     "workflowSerialization": "NewtonsoftJson",
     "excludedLoggedData": [
       "Private:*",
@@ -58,6 +58,40 @@
     {
       "filePath": "ep_SingleJob.cs",
       "uniqueId": "452cb66e-bc4f-4de6-ba20-8b7b77920d77",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "ep_MaestroPerformer.cs",
+      "uniqueId": "b98d6c7b-5c9d-4b2c-9c4d-2dd8a97c5e1f",
+      "input": [
+        {
+          "name": "in_InputData",
+          "type": "System.String",
+          "required": true,
+          "hasDefault": false
+        }
+      ],
+      "output": [
+        {
+          "name": "out_OutputData",
+          "type": "System.String"
+        },
+        {
+          "name": "out_Status",
+          "type": "System.String"
+        }
+      ]
+    },
+    {
+      "filePath": "Workflows\\LogInsightsData.cs",
+      "uniqueId": "fd5365f5-00b0-4b3f-bee4-46051c415bcc",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "ep_MaestroDispatcher.cs",
+      "uniqueId": "08e327ff-4cd9-4447-9d89-e6c65b8859c8",
       "input": [],
       "output": []
     }
